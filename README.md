@@ -2,6 +2,17 @@
 
 本仓库用于记录 **Official DeepSeek Harness** 与 **DSH SuperAgent** 的学习与实践,内容以实际动手验证为准。
 
+## 文档导航(Documentation)
+
+文档位于 [docs/](./docs/) 目录,按以下四类组织;各分类的用途与内容范围见分类目录下的 README:
+
+| 分类 | 说明 | 目录 |
+| --- | --- | --- |
+| 学习过程(Learning Notes) | 概念、架构与工作机制的学习记录 | [docs/learning-notes](./docs/learning-notes/README.md) |
+| 原生配置(Native Configuration) | 官方原生配置整理与实际配置记录 | [docs/native-configuration](./docs/native-configuration/README.md) |
+| 实际使用经验(Hands-on Experience) | 真实使用中的操作、问题与解决记录 | [docs/hands-on-experience](./docs/hands-on-experience/README.md) |
+| 验证结果(Verification Results) | 功能与行为的验证记录及结论 | [docs/verification-results](./docs/verification-results/README.md) |
+
 ## 项目简介
 
 本仓库主要记录以下四类内容:
